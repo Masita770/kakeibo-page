@@ -12,47 +12,47 @@
 <body>
   <header>
     <h1>シンプルな家計簿アプリ</h1>
-  </header>
+    <h2家計簿をつけて節約 </header>
 
-  <main>
-    <section aria-labelledby="entry-heading">
-      <h2 id="entry-heading">支出を登録</h2>
-      <form>
-        <p>
-          <label for="entry-date">日付</label>
-          <input id="entry-date" name="date" type="date" required>
-        </p>
-        <p>
-          <label for="entry-item">品目</label>
-          <input id="entry-item" name="item" type="text" required>
-        </p>
-        <p>
-          <label for="entry-amount">金額（円）</label>
-          <input id="entry-amount" name="amount" type="number" min="0" step="1" required>
-        </p>
-        <button type="submit">追加</button>
-      </form>
-    </section>
+      <main>
+        <section aria-labelledby="entry-heading">
+          <h2 id="entry-heading">支出を登録</h2>
+          <form>
+            <p>
+              <label for="entry-date">日付</label>
+              <input id="entry-date" name="date" type="date" required>
+            </p>
+            <p>
+              <label for="entry-item">品目</label>
+              <input id="entry-item" name="item" type="text" required>
+            </p>
+            <p>
+              <label for="entry-amount">金額（円）</label>
+              <input id="entry-amount" name="amount" type="number" min="0" step="1" required>
+            </p>
+            <button type="submit">追加</button>
+          </form>
+        </section>
 
-    <section aria-labelledby="list-heading">
-      <h2 id="list-heading">支出一覧</h2>
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">日付</th>
-            <th scope="col">品目</th>
-            <th scope="col">金額</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td colspan="3">登録されたデータはありません。</td>
-          </tr>
-        </tbody>
-      </table>
-      <p>合計金額：<output aria-label="合計金額">0</output>円</p>
-    </section>
-  </main>
+        <section aria-labelledby="list-heading">
+          <h2 id="list-heading">支出一覧</h2>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">日付</th>
+                <th scope="col">品目</th>
+                <th scope="col">金額</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td colspan="3">登録されたデータはありません。</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>合計金額：<output aria-label="合計金額">0</output>円</p>
+        </section>
+      </main>
 </body>
 
 </html>
